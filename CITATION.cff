@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "An FV Instrument Whose First Probe Cannot Be Measured by a Second One (PC-12624)"
+message: "If you use this work, please cite it using the metadata from this file."
+type: software
+authors:
+  - family-names: Chen
+    given-names: Bo
+    affiliation: "University of Hong Kong"
+repository-code: "https://github.com/bochencs/pc12624-fewster-verch-heisenberg-cut-counterexample"
+license: MIT
+date-released: "2026-12-26"
